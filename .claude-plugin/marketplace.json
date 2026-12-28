@@ -1,0 +1,16 @@
+{
+  "name": "mani",
+  "owner": {
+    "name": "Oooah"
+  },
+  "metadata": {
+    "description": "Mani plugins: your cash flow, spending and investments, from a conversation with Claude"
+  },
+  "plugins": [
+    {
+      "name": "mani",
+      "source": "./mani",
+      "description": "The Mani connector, with skills to set up your books, import statements, review the month, check bills and prepare for tax"
+    }
+  ]
+}

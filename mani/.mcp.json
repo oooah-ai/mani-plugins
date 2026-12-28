@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mani": {
+      "type": "http",
+      "url": "https://askmani.ai/api/mcp"
+    }
+  }
+}

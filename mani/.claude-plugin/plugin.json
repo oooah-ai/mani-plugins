@@ -1,0 +1,14 @@
+{
+  "name": "mani",
+  "displayName": "Mani",
+  "version": "0.1.0",
+  "description": "Work on your money in Mani with Claude: set up your books, import statements, sort transactions, review the month, check bills and get your records ready for tax.",
+  "author": {
+    "name": "Oooah",
+    "url": "https://oooah.ai"
+  },
+  "homepage": "https://askmani.ai",
+  "repository": "https://github.com/oooah-ai/mani-plugins",
+  "privacyPolicyUrl": "https://askmani.ai/privacy",
+  "license": "MIT"
+}
